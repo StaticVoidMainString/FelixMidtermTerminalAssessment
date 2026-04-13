@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41322990761",
+    "project_id": "fieldagent-bf44b",
+    "storage_bucket": "fieldagent-bf44b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41322990761:android:2bf5f896ced3e744052db8",
+        "android_client_info": {
+          "package_name": "com.example.felixmidtermass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjJfdfeFUzgHgwDdeKldfkiFRumaUGBNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
